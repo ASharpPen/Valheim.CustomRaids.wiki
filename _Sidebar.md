@@ -9,6 +9,7 @@
 - [General](Config-General)
 - [Raids](Config-Raids)
 	- [Example](Config-Raids#Example)
+	- [Example - Disable Trolls](Config-Raids#Example-Disable-Trolls)
 	- [Config Options](Config-Raids#Config-Options)
 	- [Supplemental Files](Config-Raids#Supplemental)
 
