@@ -6,6 +6,8 @@ Custom Raids works off 2 different types of configuration files.
 	- Main file for adding raid configuration.
 	- This file is intentionally empty.
 
+Configurations are loaded upon entering a world / starting the server.
+
 All configurations are placed in the default BepInEx configuration folder, and generated upon starting the game.
 
 Additionally, it is possible to add raids in separate "supplemental" files, to allow for easier separation and management.
