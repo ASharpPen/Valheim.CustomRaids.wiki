@@ -3,6 +3,8 @@
 - [FAQ](Home#faq)
 - [Client / Server](Home#client--server)
 
+### [How do raids work?](how-do-raids-work)
+
 ### [Configs](Config-Types)
 - [General](Config-General)
 - [Raids](Config-Raids)
