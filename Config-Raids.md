@@ -1,6 +1,6 @@
 To add a raid you must:
 
-1. Add a raid section with general event configuration
+1. Add a raid section with general raid configuration
 
 ``` INI 
 [YourRaidName]
@@ -26,3 +26,4 @@ For multiple raids, repeat from step 1.
 ## Supplemental raid file "custom_raids.supplemental.my_raid_name.cfg"
 
 Exactly as for the main raid file (custom_raids.raids.cfg). This is simply to allow for easy splitting into multiple files, and for others to easily add new raids to Custom Raids.
+
