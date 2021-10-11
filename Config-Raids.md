@@ -30,6 +30,9 @@ For multiple raids, repeat from step 1.
 Exactly as for the main raid file (custom_raids.raids.cfg). This is simply to allow for easy splitting into multiple files, and for others to easily add new raids to Custom Raids.
 
 # Raid Options
+
+All settings are __optional__. Default values will be used for any setting missing. Though do be aware that it is not possible to override individual settings for existing raids, defaults will also be used in overrides, for any missing settings.
+
 | Setting | Type | Default | Example | Description |
 | ------- | ----- | ---- | ---- |
 | Name | String | Deer Army | DoubleTroll | Name of event. Can be used to override existing raid with same name (I am looking at you, foresttrolls...) |
