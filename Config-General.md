@@ -1,0 +1,51 @@
+General configuration includes general mod controls, overall event system changes, and debugging options.
+
+``` INI
+
+[General]
+
+## Loads raid configurations from supplemental files.
+## Eg. custom_raid.supplemental.my_raid.cfg will be included on load.
+LoadSupplementalRaids = true
+
+## Generates predefined supplemental raids. The generated raids are disabled by default.
+GeneratePresetRaids = true
+
+[EventSystem]
+
+## If enabled, removes all existing raids and only allows configured. Will only remove non-random events, leaving boss events as is.
+RemoveAllExistingRaids = false
+
+## Enable/disable override of existing events when event names match.
+OverrideExisting = true
+
+## Frequency between checks for new raids. Value is in minutes.
+EventCheckInterval = 46
+
+## Chance of raid, per check interval. 100 is 100%.
+EventTriggerChance = 20
+
+[IndividualRaids]
+
+## If enabled, Custom Raids will overhaul the games way of checking for raids.
+## This allows for setting individual frequencies and chances for each raid.
+UseIndividualRaidChecks = false
+
+## If overhaul is enabled, ensures a minimum amount of minutes between each raid.
+MinimumTimeBetweenRaids = 46
+
+[Debug]
+
+## If enabled, scans existing raid event data, and dumps to a file in the plugin folder.
+WriteDefaultEventDataToDisk = false
+
+## If enabled, dumps raid event data after applying configuration to a file in the plugin folder.
+WritePostChangeEventDataToDisk = false
+
+## If enabled, scans existing environment data, and dumps to a file in the plugin folder.
+WriteEnvironmentDataToDisk = false
+
+## If enabled, scans existing global keys, and dumps to a file in the plugin folder.
+WriteGlobalKeyDataToDisk = false
+
+```
