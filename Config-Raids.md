@@ -66,3 +66,46 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionMaxPlayersOnline | int | 0 | 2 | Maximum players online for raid to activate. 0 means no limit | 1.5 |
 
 # Raid Spawn Options
+
+Options for what should be spawning during the raid. As with [Raid Options](#Raid-Options), all settings are __optional__.
+
+| Setting | Type | Default | Example | Description |
+| ------- | ---- | ------- | ------- | ----------- |
+| Name | string | DeerALot | Draugr Party Time | Spawn configuration name |
+| Enabled | bool | true | false | Enable/disable this entry |
+| PrefabName | string | Deer | Draugr | Prefab name of entity to spawn. This can be any prefab |
+| MaxSpawned | int | 1 | 5 | Maximum number of prefab spawned in local surroundings |
+| SpawnInterval | float | 1 | 20 | Seconds between new spawn checks |
+| SpawnChancePerInterval | 100 | 25 | Chance (0 to 100) to spawn new wave per interval |
+| SpawnDistance | float | 0 | 10 | Must not have another spawn of same prefab within this distance for this template to spawn |
+| SpawnRadiusMin | float | 40 | 120 | Minimum spawn distance from player. 0 defaults to 40 |
+| SpawnRadiusMax | float | 80 | 200 | Maximum spawn distance from player. 0 defaults to 80 |
+| GroupSizeMin | int | 1 | 5 | Minimum count to spawn at a time. Group spawning |
+| GroupSizeMax | int | 1 | 5 | Maximum count to spawn at a time. Group spawning |
+| SpawnAtNight | bool | true | false | Can spawn at night |
+| SpawnAtDay | bool | true | false | Toggles spawning at day. Will also cause despawning for creatures at day if false |
+| HuntPlayer | bool | true | Does what it says. Will not work for all mobs, Deer will ignore it |
+| GroundOffset | float | 0.5 | 20 | Offset to ground to spawn at. Negative means below ground, the higher the further into the sky |
+| MinLevel | int | 1 | 3 | Min level of spawn (2 is one star) |
+| MaxLevel | int | 1 | 15 | Max level of spawn (2 is one star) |
+| RequiredGlobalKey | string | | defeated_bonemass | Global key required for spawning. Leave empty for no requirement. |
+| RequiredNotGlobalKey | string | | defeated_bonemass, KilledTroll | Global keys which disable spawning |
+| RequiredEnvironments | string | Misty, Thunderstorm | List of environments enabling spawn. Leave empty for no requirement. |
+| GroupRadius | float | 3 | 15 | Size of circle to spawn group inside. A spot within SpawnRadiusMin and SpawnRadiusMax will be picked as center of this circle |
+| AltitudeMin | float | -1000 | 5 | Minimum required altitude (distance to water surface) to spawn in |
+| AltitudeMax | float | 1000 | 100 | Maximum required altitude (distance to water surface) to spawn in |
+| TerrainTiltMin | float | 0 | 120 | Minimum required tilt of terrain to spawn in |
+| TerrainTiltMax | float | 35 | 45 | Maximum required tilt of terrain to spawn in |
+| InForest | bool | true | false | Toggles spawning in forest |
+| OutsideForest | bool | true | false | Toggles spawning outside of forest |
+| OceanDepthMin | float | 0 | | Minimum required ocean depth to spawn in. Ignored if min == max |
+| OceanDepthMax | float | 0 | | Maximum required ocean depth to spawn in. Ignored if min == max |
+| Faction | string | | ForestMonsters | Set a single custom faction for mob. This overrules the raids faction setting if set. |
+| ConditionDistanceToCenterMin| float | 0 | 1000 | Minimum distance to center of map for entity to spawn |
+| ConditionDistanceToCenterMax | float | 0 | 5000 | Maximum distance to center of map for entity to spawn. 0 means limitless |
+| ConditionWorldAgeDaysMin | float | 0 | 10 | Minimum world age in in-game days for this entity to spawn |
+| ConditionWorldAgeDaysMax | float | 0 | 50 | Maximum world age in in-game days for this entity to spawn. 0 means no max |
+| DistanceToTriggerPlayerConditions | int | 100 | 200 | Distance of player to spawner, for player to be included in player based checks such as ConditionNearbyPlayersCarryValue |
+| ConditionNearbyPlayersCarryValue | int | 0 | 25 | Checks if nearby players have a combined value in inventory above this condition. Eg. If set to 100, entry will only activate if nearby players have more than 100 worth of values combined |
+| ConditionNearbyPlayerCarriesItem | string | | IronScrap, DragonEgg | Checks if nearby players have any of the listed item prefab names in inventory |
+| ConditionNearbyPlayersNoiseThreshold | float | 0 | 80 | Checks if any nearby players are emitting noise at or above the threshold |
