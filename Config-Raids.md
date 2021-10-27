@@ -34,7 +34,7 @@ Exactly as for the main raid file (custom_raids.raids.cfg). This is simply to al
 All settings are __optional__. Default values will be used for any setting missing. Though do be aware that it is not possible to override individual settings for existing raids, defaults will also be used in overrides, for any missing settings.
 
 | Setting | Type | Default | Example | Description | Version |
-| ------- | ----- | ---- | ---- | ---- |
+| ------- | ---- | ------- | ------- | ----------- | ------- |
 | Name | String | Deer Army | DoubleTroll | Name of event. Will override existing raid with same name | |
 | Enabled | bool | true | false | Enable/disable raid | |
 | Duration | float | 90 | 3600 | Duration of raid in seconds | |
@@ -43,7 +43,7 @@ All settings are __optional__. Default values will be used for any setting missi
 | NearBaseOnly | bool | true | false | Spawn raid near base only | |
 | RequiredGlobalKeys | string | | defeated_bonemass, defeated_dragon | List of required global keys. Leave empty for no requirement | |
 | NotRequiredGlobalKeys | string | | defeated_bonemass, defeated_dragon | List of global keys disabling raid | |
-| RequireOneOfGlobalKeys | string | | defeated_bonemass, defeated_gdking | List of global keys of which one is required. Leave empty for no requirement. |
+| RequireOneOfGlobalKeys | string | | defeated_bonemass, defeated_gdking | List of global keys of which one is required. Leave empty for no requirement.||
 | PauseIfNoPlayerInArea | bool | true | false | Raid timer freezes when no players are nearby | |
 | ForceEnvironment | string | | Misty | Name of weather/environment to set during raid | |
 | ForceMusic | string | CombatEventL1 | CombatEventL2 | Name of music to play during raid | |
