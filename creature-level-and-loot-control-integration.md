@@ -24,7 +24,7 @@ SetInfusion=Fire
 ## Config Options
 
 | Setting | Type | Default | Example | Description |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | ConditionWorldLevelMin | int | -1 | 2 | Minimum CLLC world level for spawn to activate. Negative value disables this condition |
 | ConditionWorldLevelMax | int | -1 | 4 | Maximum CLLC world level for spawn to active. Negative value disables this condition |
 | SetInfusion | string | | Fire | Assigns the specified infusion to creature spawned. Ignored if empty |
