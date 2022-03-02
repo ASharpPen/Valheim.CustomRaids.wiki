@@ -29,7 +29,34 @@ For multiple raids, repeat from step 1.
 
 Exactly as for the main raid file (custom_raids.raids.cfg). This is simply to allow for easy splitting into multiple files, and for others to easily add new raids to Custom Raids.
 
-# Raid Options
+## Example
+
+```INI
+[Example_Raid]
+Enabled = true
+Name = Example1
+Random = true
+NearBaseOnly = false
+RaidFrequency = 0.1
+RaidChance = 100
+
+[Example_Raid.0]
+PrefabName = Skeleton
+HuntPlayer = true
+MaxSpawned = 10
+SpawnInterval = 2
+SpawnChancePerInterval = 100
+```
+
+## Example - Disable Trolls
+
+``` INI
+[foresttrolls]
+Name=foresttrolls
+Enabled=false
+```
+
+## Raid Options
 
 All settings are __optional__. Default values will be used for any setting missing. Though do be aware that it is not possible to override individual settings for existing raids, defaults will also be used in overrides, for any missing settings.
 
@@ -66,7 +93,7 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionAltitudeMax | float | 1000 | 50 | Maximum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
 | ConditionEnvironment | string | | Clear, Thunderstorm | List of environments enabling raid. Environment to compare to when on dedicated server is calculated, so it might be a bit off. Leave empty for no requirement | 1.5 |
 
-# Raid Spawn Options
+## Raid Spawn Options
 
 Options for what should be spawning during the raid. As with [Raid Options](#Raid-Options), all settings are __optional__.
 
