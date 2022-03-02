@@ -9,7 +9,7 @@
 - [General](Config-General)
 - [Raids](Config-Raids)
 	- [Example](Config-Raids#Example)
-	- [Example - Disable Trolls](Config-Raids#Example-Disable-Trolls)
+	- [Example - Disable Trolls](Config-Raids#Example---Disable-Trolls)
 	- [Raid Options](Config-Raids#Raid-Options)
 	- [Raid Spawn Options](Config-Raids#Raid-Spawn-Options)
 ### Mod-specific Configuration
