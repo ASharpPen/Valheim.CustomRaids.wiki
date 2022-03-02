@@ -58,12 +58,13 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionWorldAgeDaysMax | float | 0 | 100 | Maximum number of in-game days of the world, for this raid to be possible. 0 means no limit | 1.3 |
 | ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center for this raid to activate. | 1.3 |
 | ConditionDistanceToCenterMax | float | 0 | 2000 | Maximum distance to center for this raid to activate. 0 means limitless. | 1.3 |
-| ConditionAltitudeMin | float | -10000 | 5 | Minimum altitude for raid to activate | 1.5 |
-| ConditionAltitudeMax | float | 10000 | 50 | Maximum altitude for raid to activate | 1.5 |
 | ConditionMinPlayersNearby | int | 0 | 5 | Minimum players in area for raid to activate | 1.5 |
 | ConditionMaxPlayersNearby | int | 0 | 3 | Maximum players in area for raid to activate. 0 means no limit | 1.5 |
 | ConditionMinPlayersOnline | int | 0 | 10 | Minimum players online for raid to activate | 1.5 |
 | ConditionMaxPlayersOnline | int | 0 | 2 | Maximum players online for raid to activate. 0 means no limit | 1.5 |
+| ConditionAltitudeMin | float | -1000 | 5 | Minimum altitude (distance to water surface) for raid to activate. Calculated when on dedicated server, so it might be a bit off| 1.5 |
+| ConditionAltitudeMax | float | 1000 | 50 | Maximum altitude (distance to water surface) for raid to activate. Calculated when on dedicated server, so it might be a bit off | 1.5 |
+| ConditionEnvironment | string | | Clear, Thunderstorm | Raid can only activate if any of the listed environments is currently active. Calculated when on dedicated server, so it might be a bit off | 1.5 |
 
 # Raid Spawn Options
 
