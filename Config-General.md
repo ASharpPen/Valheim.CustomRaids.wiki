@@ -48,4 +48,6 @@ WriteEnvironmentDataToDisk = false
 ## If enabled, scans existing global keys, and dumps to a file in the plugin folder.
 WriteGlobalKeyDataToDisk = false
 
+# Folder path to write to. Root folder is BepInEx.
+DebugFileFolder = Debug
 ```
