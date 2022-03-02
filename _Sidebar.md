@@ -12,6 +12,17 @@
 	- [Example - Disable Trolls](Config-Raids#Example-Disable-Trolls)
 	- [Config Options](Config-Raids#Config-Options)
 	- [Supplemental Files](Config-Raids#Supplemental)
+### Mod-specific Configuration
+- [Creature Level and Loot Control](creature-level-and-loot-control-integration)
+	- [Example](creature-level-and-loot-control-integration#Example)
+	- [Config Options](creature-level-and-loot-control-integration#Config-Options)
+	- [Field Options](creature-level-and-loot-control-integration#field-options)
+		- [Boss Affixes](creature-level-and-loot-control-integration#boss-affixes)
+		- [Extra Effects](creature-level-and-loot-control-integration#extra-effects)
+		- [Infusions](creature-level-and-loot-control-integration#infusions)
+- [Spawn That](spawn-that-integration)
+	- [Example](spawn-that-integration#Example)
+	- [Config Options](spawn-that-integration#Example)
 
 ### [Field Options](field-options)
 - [Biomes](field-options#biomes)
