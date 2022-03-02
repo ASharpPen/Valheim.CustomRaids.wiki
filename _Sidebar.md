@@ -10,8 +10,8 @@
 - [Raids](Config-Raids)
 	- [Example](Config-Raids#Example)
 	- [Example - Disable Trolls](Config-Raids#Example-Disable-Trolls)
-	- [Config Options](Config-Raids#Config-Options)
-	- [Supplemental Files](Config-Raids#Supplemental)
+	- [Raid Options](Config-Raids#Raid-Options)
+	- [Raid Spawn Options](Config-Raids#Raid-Spawn-Options)
 ### Mod-specific Configuration
 - [Creature Level and Loot Control](creature-level-and-loot-control-integration)
 	- [Example](creature-level-and-loot-control-integration#Example)
