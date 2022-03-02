@@ -62,9 +62,9 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionMaxPlayersNearby | int | 0 | 3 | Maximum players in area for raid to activate. 0 means no limit | 1.5 |
 | ConditionMinPlayersOnline | int | 0 | 10 | Minimum players online for raid to activate | 1.5 |
 | ConditionMaxPlayersOnline | int | 0 | 2 | Maximum players online for raid to activate. 0 means no limit | 1.5 |
-| ConditionAltitudeMin | float | -1000 | 5 | Minimum altitude (distance to water surface) for raid to activate. Calculated when on dedicated server, so it might be a bit off| 1.5 |
-| ConditionAltitudeMax | float | 1000 | 50 | Maximum altitude (distance to water surface) for raid to activate. Calculated when on dedicated server, so it might be a bit off | 1.5 |
-| ConditionEnvironment | string | | Clear, Thunderstorm | Raid can only activate if any of the listed environments is currently active. Calculated when on dedicated server, so it might be a bit off | 1.5 |
+| ConditionAltitudeMin | float | -1000 | 5 | MMinimum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
+| ConditionAltitudeMax | float | 1000 | 50 | Maximum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
+| ConditionEnvironment | string | | Clear, Thunderstorm | List of environments enabling raid. Environment to compare to when on dedicated server is calculated, so it might be a bit off. Leave empty for no requirement | 1.5 |
 
 # Raid Spawn Options
 
