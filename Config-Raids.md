@@ -92,6 +92,13 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionAltitudeMin | float | -1000 | 5 | MMinimum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
 | ConditionAltitudeMax | float | 1000 | 50 | Maximum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
 | ConditionEnvironment | string | | Clear, Thunderstorm | List of environments enabling raid. Environment to compare to when on dedicated server is calculated, so it might be a bit off. Leave empty for no requirement | 1.5 |
+| ConditionMustBeNearPrefab | string | | FineWood, Blueberries | List of prefab names enabling raid when nearby. A single prefab in the list must be near. Leave empty for no requirements | 1.6 |
+| ConditionMustBeNearPrefabDistance | int | 100 | 50 | Radius from raid center used for ConditionMustBeNearPrefab | 1.6 |
+| ConditionMustBeNearAllPrefabs | string | | FineWood, Blueberries | List of prefab names enabling raid when all are nearby. If any prefab in the list is not nearby, raid will not be started. Leave empty for no requirements | 1.6 |
+| ConditionMustBeNearAllPrefabsDistance | int | 100 | 25 | Radius from raid center used for ConditionMustBeNearAllPrefabs | 1.6 |
+| ConditionMustNotBeNearPrefab | string | | piece_workbench, FineWood | List of prefab names disabling raid when nearby. None of the listed prefab can be near. Leave empty for no requirements | 1.6 |
+| ConditionMustNotBeNearPrefabDistance | int | 100 | 37 | Radius from raid center used for ConditionMustNotBeNearPrefab | 1.6 |
+| OnStopStartRaid | string | | foresttrolls | When this event stops, start a new raid at the same position, with the specified name. Note, this will ignore all conditions otherwise required for that raid. This is intended for chaining raids | 1.6 |
 
 ## Raid Spawn Options
 
