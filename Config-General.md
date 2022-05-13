@@ -11,6 +11,15 @@ LoadSupplementalRaids = true
 ## Generates predefined supplemental raids. The generated raids are disabled by default.
 GeneratePresetRaids = true
 
+## Disables automatic updating and saving of raid configurations.
+## This means no comments or missing options will be added, but.. allows you to keep things compact.
+## Note: This also has a massive impact upon load time.
+StopTouchingMyConfigs = false
+
+## Server option. If enabled, pauses the event timers when no players are online. 
+## This means if a raid happened a minute before everyone logged out, and everyone logs in an hour later, the game will consider the last raid as having happened one minute before the login.
+PauseEventTimersWhileOffline = true
+
 [EventSystem]
 
 ## If enabled, removes all existing raids and only allows configured. Will only remove non-random events, leaving boss events as is.
