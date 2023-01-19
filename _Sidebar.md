@@ -34,3 +34,4 @@
 
 ### Data
 - [Default Raids](Data-Default-Raids)
+- [Locations](Data-Locations)
