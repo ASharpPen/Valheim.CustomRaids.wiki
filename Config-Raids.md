@@ -99,6 +99,7 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionMustNotBeNearPrefab | string | | piece_workbench, FineWood | List of prefab names disabling raid when nearby. None of the listed prefab can be near. Leave empty for no requirements | 1.6 |
 | ConditionMustNotBeNearPrefabDistance | int | 100 | 37 | Radius from raid center used for ConditionMustNotBeNearPrefab | 1.6 |
 | OnStopStartRaid | string | | foresttrolls | When this event stops, start a new raid at the same position, with the specified name. Note, this will ignore all conditions otherwise required for that raid. This is intended for chaining raids | 1.6 |
+| ConditionLocation | string | | Runestone_Boars, StartTemple | List of locations in which this raid is enabled |
 
 ## Raid Spawn Options
 
