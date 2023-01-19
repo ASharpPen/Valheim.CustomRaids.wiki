@@ -51,17 +51,20 @@ DebugOn = false
 ## Enables trace logging. Note, this will generate a LOT of log entries.
 TraceLogging = false
 
-## If enabled, scans existing raid event data, and dumps to a file.
+## If enabled, scans existing raid event data, and writes to a file.
 WriteDefaultEventDataToDisk = false
 
 ## If enabled, dumps raid event data after applying configuration to a file.
 WritePostChangeEventDataToDisk = false
 
-## If enabled, scans existing environment (weather) data, and dumps to a file.
+## If enabled, scans existing environment (weather) data, and writes to a file.
 WriteEnvironmentDataToDisk = false
 
-## If enabled, scans existing global keys, and dumps to a file.
+## If enabled, scans existing global keys, and writes to a file.
 WriteGlobalKeyDataToDisk = false
+
+## If enabled, scans existing locations (aka. points of interest) and writes to a file.
+WriteLocationsToDisk = false
 
 ## Folder path to write to. Root folder is BepInEx.
 DebugFileFolder = Debug
