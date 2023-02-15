@@ -21,7 +21,7 @@
 - killed_surtling
 - KilledBat
 
-Additional keys can be created manually through console commands, or by a mod like [Enhanced Progress Tracker](https://valheim.thunderstore.io/package/ASharpPen/Enhanced_Progress_Tracker/).
+Additional keys can be created manually through console commands or by other mods.
 
 # Environments
 - Clear
