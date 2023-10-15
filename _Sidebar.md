@@ -5,6 +5,8 @@
 
 ### [How do raids work?](how-do-raids-work)
 
+### [Console Commands](console-commands)
+
 ### [Configs](Config-Types)
 - [General](Config-General)
 - [Raids](Config-Raids)
