@@ -100,6 +100,10 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionMustNotBeNearPrefabDistance | int | 100 | 37 | Radius from raid center used for ConditionMustNotBeNearPrefab | 1.6 |
 | OnStopStartRaid | string | | foresttrolls | When this event stops, start a new raid at the same position, with the specified name. Note, this will ignore all conditions otherwise required for that raid. This is intended for chaining raids | 1.6 |
 | ConditionLocation | string | | Runestone_Boars, StartTemple | List of locations in which this raid is enabled |
+| ConditionPlayerMustHaveAnyOfPlayerKeys | string | | defeated_bonemass, defeated_gdking | (Enabled by world-modifier) List player-specific keys used for player-based raids, of which player must have at least one. Ignored if empty or if a required known item was found from ConditionPlayerMustKnowAnyOfItems  | 1.7.9 |
+| ConditionPlayerMustNotHaveAnyOfPlayerKeys | string | | defeated_bonemass, defeated_gdking | (Enabled by world-modifier) List player-specific keys used for player-based raids, of which player must not have any of the listed. Ignored if empty | 1.7.9 |
+| ConditionPlayerMustKnowAnyOfItems | string | | DragonTear, PickaxeIron | (Enabled by world-modifier) List of player-known items used for player-based raids, of which player must know at least one. Ignored if empty | 1.7.9 |
+| ConditionPlayerMustNotKnowAnyOfItems | string | | DragonTear, PickaxeIron | (Enabled by world-modifier) List of player-known items used for player-based raids, of which player must not know any of the listed. Ignored if empty | 1.7.9 |
 
 ## Raid Spawn Options
 
