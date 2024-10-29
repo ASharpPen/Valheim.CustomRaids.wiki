@@ -104,6 +104,7 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionPlayerMustNotHaveAnyOfPlayerKeys | string | | defeated_bonemass, defeated_gdking | (Enabled by world-modifier) List player-specific keys used for player-based raids, of which player must not have any of the listed. Ignored if empty | 1.7.9 |
 | ConditionPlayerMustKnowAnyOfItems | string | | DragonTear, PickaxeIron | (Enabled by world-modifier) List of player-known items used for player-based raids, of which player must know at least one. Ignored if empty | 1.7.9 |
 | ConditionPlayerMustNotKnowAnyOfItems | string | | DragonTear, PickaxeIron | (Enabled by world-modifier) List of player-known items used for player-based raids, of which player must not know any of the listed. Ignored if empty | 1.7.9 |
+| ConditionPlayerMustHaveAllOfPlayerKeys| string | | defeated_bonemass, defeated_gdking | (Enabled by world-modifier) List player-specific keys used for player-based raids, of which player must have all. Ignored if empty | 1.7.13 |
 
 ## Raid Spawn Options
 
