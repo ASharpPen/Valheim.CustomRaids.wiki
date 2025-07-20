@@ -150,3 +150,6 @@ Options for what should be spawning during the raid. As with [Raid Options](#Rai
 | ConditionNearbyPlayersCarryValue | int | 0 | 25 | Checks if nearby players have a combined value in inventory above this condition. Eg. If set to 100, entry will only activate if nearby players have more than 100 worth of values combined |
 | ConditionNearbyPlayerCarriesItem | string | | IronScrap, DragonEgg | Checks if nearby players have any of the listed item prefab names in inventory |
 | ConditionNearbyPlayersNoiseThreshold | float | 0 | 80 | Checks if any nearby players are emitting noise at or above the threshold |
+| InLava | bool | false | true | Toggles spawning in lava |
+| OutsideLava | bool | true | false | Toggles spawning outside lava |
+| InsidePlayerBase | bool | false | true | Toggles spawning inside player-base area |
