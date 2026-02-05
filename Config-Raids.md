@@ -85,10 +85,10 @@ All settings are __optional__. Default values will be used for any setting missi
 | ConditionWorldAgeDaysMax | float | 0 | 100 | Maximum number of in-game days of the world, for this raid to be possible. 0 means no limit | 1.3 |
 | ConditionDistanceToCenterMin | float | 0 | 1000 | Minimum distance to center for this raid to activate. | 1.3 |
 | ConditionDistanceToCenterMax | float | 0 | 2000 | Maximum distance to center for this raid to activate. 0 means limitless. | 1.3 |
-| ConditionMinPlayersNearby | int | 0 | 5 | Minimum players in area for raid to activate | 1.5 |
-| ConditionMaxPlayersNearby | int | 0 | 3 | Maximum players in area for raid to activate. 0 means no limit | 1.5 |
-| ConditionMinPlayersOnline | int | 0 | 10 | Minimum players online for raid to activate (Multiplayer only, ignored in singleplayer) | 1.5 |
-| ConditionMaxPlayersOnline | int | 0 | 2 | Maximum players online for raid to activate. 0 means no limit (Multiplayer only, ignored in singleplayer) | 1.5 |
+| ConditionPlayersNearbyMin | int | 0 | 5 | Minimum players in area for raid to activate | 1.5 |
+| ConditionPlayersNearbyMax | int | 0 | 3 | Maximum players in area for raid to activate. 0 means no limit | 1.5 |
+| ConditionPlayersOnlineMin | int | 0 | 10 | Minimum players online for raid to activate (Multiplayer only, ignored in singleplayer) | 1.5 |
+| ConditionPlayersOnlineMax | int | 0 | 2 | Maximum players online for raid to activate. 0 means no limit (Multiplayer only, ignored in singleplayer) | 1.5 |
 | ConditionAltitudeMin | float | -1000 | 5 | Minimum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
 | ConditionAltitudeMax | float | 1000 | 50 | Maximum altitude (distance to water surface) for raid to activate. Altitude is calculated when on dedicated server, so it might be a bit off | 1.5 |
 | ConditionEnvironment | string | | Clear, Thunderstorm | List of environments enabling raid. Environment to compare to when on dedicated server is calculated, so it might be a bit off. Leave empty for no requirement | 1.5 |
